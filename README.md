@@ -1,24 +1,18 @@
-# Navbat MVP
+# Navbat MVP v2
 
-Минимальный MVP электронной очереди.
+Добавлено:
+- QR-код для пациентов в `/admin`
+- 3 врача: Терапевт, Педиатр, УЗИ
+- отдельная очередь для каждого врача
+- общее табло по 3 кабинетам
+
+## Обновление базы
+В Supabase SQL Editor выполнить `supabase/migration_v2.sql`.
 
 ## Экраны
-
-- `/patient` — пациент получает талон
-- `/doctor` — врач вызывает следующего
-- `/display` — табло
-- `/admin` — сброс очереди
-
-## Запуск
-
-1. Создать проект в Supabase.
-2. Открыть SQL Editor и выполнить `supabase/schema.sql`.
-3. Скопировать `.env.example` в `.env.local`.
-4. Вставить `NEXT_PUBLIC_SUPABASE_URL` и `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
-5. Выполнить:
-   `npm install`
-   `npm run dev`
-
-## Деплой
-
-Импортировать GitHub-репозиторий в Vercel и добавить те же две переменные окружения.
+- `/patient`
+- `/doctor?doctor=1`
+- `/doctor?doctor=2`
+- `/doctor?doctor=3`
+- `/display`
+- `/admin`
